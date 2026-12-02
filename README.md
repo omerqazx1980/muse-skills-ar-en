@@ -32,7 +32,7 @@
 
 1. افتح مستودع المهارة من الجدول أعلاه.
 2. اتبع خطوات التثبيت في README الخاص بها (كل مستودع فيه README عربي + README_EN إنجليزي).
-3. فيديو تعليمي قادم يشرح التنزيل من GitHub خطوة بخطوة — مسودة سكربته في [`VIDEO_TUTORIAL_BRIEF.md`](VIDEO_TUTORIAL_BRIEF.md)، ويُشار إليه في README كل مهارة (رابطه يُضاف عند النشر).
+3. فيديو تعليمي يشرح التنزيل من GitHub خطوة بخطوة: [كيف تنزّل المهارة](https://youtube.com/shorts/ChnlfYFDq40) — مسودة سكربته في [`VIDEO_TUTORIAL_BRIEF.md`](VIDEO_TUTORIAL_BRIEF.md)، ويُشار إليه في README كل مهارة.
 
 ## ملخصات الفيديو التعريفية
 
